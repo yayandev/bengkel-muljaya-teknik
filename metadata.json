@@ -1,0 +1,6 @@
+{
+  "name": "Bengkel Mobil Mul Jaya Teknik",
+  "description": "Website modern Bengkel Mobil Mul Jaya Teknik Pandeglang. Dilengkapi reservasi online, galeri foto kerja asli, dan konsultasi WhatsApp instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
